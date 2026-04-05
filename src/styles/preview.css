@@ -1,0 +1,110 @@
+/* ===== Preview Page Styles ===== */
+
+.preview-page {
+  padding: 100px 0 var(--sp-16);
+  min-height: 100vh;
+}
+
+.preview-header {
+  text-align: center;
+  margin-bottom: var(--sp-8);
+}
+
+.preview-header h1 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--sp-3);
+}
+
+.preview-header p {
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+}
+
+/* --- Template Selector --- */
+.template-selector {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-8);
+  flex-wrap: wrap;
+}
+
+.template-option {
+  padding: var(--sp-4) var(--sp-6);
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  border: 2px solid var(--border-glass);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  text-align: center;
+  min-width: 140px;
+}
+
+.template-option:hover {
+  border-color: var(--border-glass-hover);
+  background: var(--bg-glass-hover);
+}
+
+.template-option.active {
+  border-color: var(--accent-violet);
+  background: rgba(139, 92, 246, 0.08);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+}
+
+.template-option-icon {
+  font-size: 28px;
+  margin-bottom: var(--sp-2);
+}
+
+.template-option-name {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  margin-bottom: var(--sp-1);
+}
+
+.template-option-desc {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* --- Resume Container --- */
+.resume-container {
+  max-width: 900px;
+  margin: 0 auto var(--sp-8);
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* --- Action Buttons --- */
+.preview-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--sp-8);
+}
+
+/* --- No Data Message --- */
+.no-data-msg {
+  text-align: center;
+  padding: var(--sp-16);
+}
+
+.no-data-msg h2 {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--sp-4);
+}
+
+.no-data-msg p {
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-6);
+}
+
+@media (max-width: 600px) {
+  .preview-page { padding: 80px 0 var(--sp-8); }
+  .resume-container { margin: 0 var(--sp-2) var(--sp-6); border-radius: var(--radius-md); }
+  .template-selector { gap: var(--sp-2); }
+  .template-option { min-width: 100px; padding: var(--sp-3) var(--sp-4); }
+}

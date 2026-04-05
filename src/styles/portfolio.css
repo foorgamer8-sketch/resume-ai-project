@@ -1,0 +1,294 @@
+/* ===== Portfolio Page Styles ===== */
+
+.portfolio-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+/* --- Portfolio Hero --- */
+.portfolio-hero {
+  padding: var(--sp-20) 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-glow);
+  opacity: 0.5;
+}
+
+.portfolio-hero-content { position: relative; z-index: 1; }
+
+.portfolio-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  color: white;
+  margin: 0 auto var(--sp-6);
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.3);
+}
+
+.portfolio-hero h1 {
+  font-size: var(--text-5xl);
+  margin-bottom: var(--sp-3);
+}
+
+.portfolio-hero .tagline {
+  font-size: var(--text-xl);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-6);
+}
+
+.portfolio-hero .summary {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* --- Portfolio Sections --- */
+.portfolio-section {
+  padding: var(--sp-16) 0;
+}
+
+.portfolio-section:nth-child(even) {
+  background: var(--bg-glass);
+  border-top: 1px solid var(--border-glass);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.portfolio-section-title {
+  font-size: var(--text-3xl);
+  text-align: center;
+  margin-bottom: var(--sp-10);
+}
+
+/* Skills */
+.portfolio-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--sp-4);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.portfolio-skill-item {
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.portfolio-skill-name {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-bottom: var(--sp-2);
+}
+
+.portfolio-skill-bar {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.portfolio-skill-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 3px;
+  transition: width 1s var(--ease-out);
+}
+
+/* Projects */
+.portfolio-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--sp-6);
+}
+
+.portfolio-project-card {
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio-project-card h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--sp-3);
+}
+
+.portfolio-project-card p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.portfolio-project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+}
+
+.portfolio-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  font-size: var(--text-sm);
+  color: var(--accent-violet);
+  margin-top: var(--sp-3);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.portfolio-project-link:hover { color: var(--accent-cyan); }
+
+/* Experience Timeline */
+.portfolio-timeline {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 32px;
+}
+
+.portfolio-timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--gradient-primary);
+}
+
+.portfolio-timeline-item {
+  margin-bottom: var(--sp-8);
+  position: relative;
+}
+
+.portfolio-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -28px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-violet);
+  border: 2px solid var(--bg-primary);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+}
+
+.portfolio-timeline-date {
+  font-size: var(--text-xs);
+  color: var(--accent-cyan);
+  font-weight: 600;
+  margin-bottom: var(--sp-1);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.portfolio-timeline-item h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--sp-1);
+}
+
+.portfolio-timeline-company {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-2);
+}
+
+.portfolio-timeline-bullets {
+  padding-left: 16px;
+}
+
+.portfolio-timeline-bullets li {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-1);
+  line-height: 1.6;
+}
+
+/* Certifications & Achievements */
+.portfolio-certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--sp-4);
+}
+
+.portfolio-cert-card {
+  padding: var(--sp-5);
+  text-align: center;
+}
+
+.portfolio-cert-icon { font-size: 28px; margin-bottom: var(--sp-3); }
+.portfolio-cert-card h4 { font-size: var(--text-base); margin-bottom: var(--sp-1); }
+.portfolio-cert-card p { font-size: var(--text-sm); color: var(--text-secondary); }
+
+/* Contact */
+.portfolio-contact {
+  text-align: center;
+  padding: var(--sp-16) 0;
+}
+
+.portfolio-contact-items {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-8);
+  flex-wrap: wrap;
+  margin-top: var(--sp-8);
+}
+
+.portfolio-contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.portfolio-contact-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-card);
+  border: 1px solid var(--border-glass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.portfolio-contact-item span {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Download HTML btn */
+.portfolio-download-row {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-4);
+  margin-top: var(--sp-10);
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .portfolio-hero { padding: var(--sp-12) 0; }
+  .portfolio-projects-grid { grid-template-columns: 1fr; }
+  .portfolio-skills-grid { grid-template-columns: 1fr; }
+  .portfolio-contact-items { flex-direction: column; align-items: center; }
+}
